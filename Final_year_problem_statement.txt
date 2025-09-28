@@ -1,0 +1,4 @@
+TItle : Automated Generation of Adversarial SQL Injection Payloads Targeting WAF-as-a-Service Models
+
+Problem Statement :
+	Web services, essential to modern infrastructure, are highly susceptible to SQL injection (SQLi) attacks, which can compromise data and application security. Web Application Firewalls (WAFs), frequently deployed as WAF-as-a-Service, are designed to detect and block such threats. However, recent research indicates that these defenses can often be bypassed by uniquely crafted, adversarial SQLi payloads that preserve their malicious intent. This project addresses the urgent need to identify and automate the generation of such, advanced SQLi payloads to systematically assess and reveal the detection weaknesses in existing WAF-as-a-Service solutions, thereby promoting the development of more robust web security mechanisms.
